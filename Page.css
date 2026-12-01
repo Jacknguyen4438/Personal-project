@@ -1,0 +1,19 @@
+body {
+    background-color: rgb(211, 216, 191);
+}
+.text{
+    text-align: center;
+}
+
+.color{
+background-color: red;
+}
+/* #test {
+ background-color: red;
+ text-align: center;
+} */
+
+/* #test {
+border: 5px solid black;
+border-radius: 5px;
+} */
