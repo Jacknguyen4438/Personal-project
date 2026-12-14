@@ -1,14 +1,23 @@
 body {
     background-color: rgb(211, 216, 191);
 }
-.text{
+
+.text {
     text-align: center;
 }
 
-.color{
-background-color: red;
+.color {
+    background-color: red;
 }
 
-.text-align{
-text-align: center;
+.text-align {
+    text-align: center;
+}
+
+#nav-bar {
+    display: flex;
+    justify-content: center;
+    gap : 10rem;
+    flex-wrap: nowrap;
+    list-style: none;
 }
